@@ -1,4 +1,4 @@
-# CapitalCred (capitalv2)
+# CapitalCred — Painel Comercial
 
 Painel web de gestão comercial para consultorias financeiras — controla clientes, listas de distribuição, vendas, comissões, metas, ranking de vendedores e chat interno em tempo real. SPA em React, com backend em Supabase (auth, banco e realtime).
 
@@ -14,8 +14,8 @@ Painel web de gestão comercial para consultorias financeiras — controla clien
 ## Como instalar
 
 ```bash
-git clone https://github.com/Ryanluskas/capitalv2.git
-cd capitalv2
+git clone https://github.com/Ryanluskas/capitalcred-painel-comercial.git
+cd capitalcred-painel-comercial
 npm install
 ```
 
